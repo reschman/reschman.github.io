@@ -2,7 +2,17 @@ name: Update weekly menu
 
 on:
   schedule:
-    - cron: "0 6 * * 1"
+    # Run every hour on Monday starting from 6:00 UTC until new menu is found
+    - cron: "0 6 * * 1"   # 6:00 UTC
+    - cron: "0 7 * * 1"   # 7:00 UTC
+    - cron: "0 8 * * 1"   # 8:00 UTC
+    - cron: "0 9 * * 1"   # 9:00 UTC
+    - cron: "0 10 * * 1"  # 10:00 UTC
+    - cron: "0 11 * * 1"  # 11:00 UTC
+    - cron: "0 12 * * 1"  # 12:00 UTC
+    - cron: "0 13 * * 1"  # 13:00 UTC
+    - cron: "0 14 * * 1"  # 14:00 UTC
+    - cron: "0 15 * * 1"  # 15:00 UTC
   workflow_dispatch:
 
 permissions:
