@@ -118,5 +118,10 @@
     "timestamp_utc": "2026-12-01T06:25:40Z",
     "discharge_m3s": 45.0,
     "source_timestamp": "01.12.2026 07:10"
+  },
+  {
+    "timestamp_utc": "2026-12-01T07:20:55Z",
+    "discharge_m3s": 45.0,
+    "source_timestamp": "01.12.2026 07:40"
   }
 ]
