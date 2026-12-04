@@ -1,10 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-03T00:38:05Z",
-    "discharge_m3s": 44.0,
-    "source_timestamp": "03.12.2026 01:30"
-  },
-  {
     "timestamp_utc": "2026-12-03T01:26:04Z",
     "discharge_m3s": 44.0,
     "source_timestamp": "03.12.2026 01:50"
@@ -123,5 +118,10 @@
     "timestamp_utc": "2026-12-04T01:31:43Z",
     "discharge_m3s": 54.0,
     "source_timestamp": "04.12.2026 02:20"
+  },
+  {
+    "timestamp_utc": "2026-12-04T02:17:19Z",
+    "discharge_m3s": 54.0,
+    "source_timestamp": "04.12.2026 03:00"
   }
 ]
