@@ -1,20 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-03T21:12:49Z",
-    "discharge_m3s": 47.0,
-    "source_timestamp": "03.12.2026 22:00"
-  },
-  {
-    "timestamp_utc": "2026-12-03T22:13:17Z",
-    "discharge_m3s": 49.0,
-    "source_timestamp": "03.12.2026 23:00"
-  },
-  {
-    "timestamp_utc": "2026-12-03T23:14:13Z",
-    "discharge_m3s": 50.0,
-    "source_timestamp": "03.12.2026 23:55"
-  },
-  {
     "timestamp_utc": "2026-12-04T00:39:53Z",
     "discharge_m3s": 53.0,
     "source_timestamp": "04.12.2026 01:30"
@@ -113,5 +98,10 @@
     "timestamp_utc": "2026-12-04T22:09:26Z",
     "discharge_m3s": 57.0,
     "source_timestamp": "04.12.2026 23:00"
+  },
+  {
+    "timestamp_utc": "2026-12-05T00:27:39Z",
+    "discharge_m3s": 60.0,
+    "source_timestamp": "05.12.2026 01:10"
   }
 ]
