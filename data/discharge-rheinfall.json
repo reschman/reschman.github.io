@@ -1,8 +1,8 @@
 {
   "station_id": "2288",
   "station_name": "Rhine Falls - Schaffhausen",
-  "discharge_m3s": 180.0,
-  "source_timestamp": "09.12.2026 04:00",
+  "discharge_m3s": 179.0,
+  "source_timestamp": "09.12.2026 05:00",
   "previous_discharge_m3s": 180.0,
   "delta_m3s": 0.0,
   "trend": "steady",
@@ -10,6 +10,6 @@
   "highest_timestamp": "25.11.2026 21:00",
   "lowest_discharge_m3s": 178.0,
   "lowest_timestamp": "08.12.2026 10:00",
-  "fetched_at_utc": "2026-12-09T03:16:16Z",
+  "fetched_at_utc": "2026-12-09T04:15:45Z",
   "source_url": "https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2288"
 }
