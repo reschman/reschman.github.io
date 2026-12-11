@@ -1,15 +1,15 @@
 {
   "station_id": "2099",
   "station_name": "Limmat - Zurich, Unterhard",
-  "discharge_m3s": 119.0,
-  "source_timestamp": "11.12.2026 01:20",
-  "previous_discharge_m3s": 85.0,
-  "delta_m3s": 66.0,
+  "discharge_m3s": 124.0,
+  "source_timestamp": "11.12.2026 02:00",
+  "previous_discharge_m3s": 119.0,
+  "delta_m3s": 70.0,
   "trend": "rising",
-  "highest_discharge_m3s": 119.0,
-  "highest_timestamp": "11.12.2026 01:20",
+  "highest_discharge_m3s": 124.0,
+  "highest_timestamp": "11.12.2026 02:00",
   "lowest_discharge_m3s": 27.0,
   "lowest_timestamp": "27.11.2026 01:20",
-  "fetched_at_utc": "2026-12-11T00:31:46Z",
+  "fetched_at_utc": "2026-12-11T01:17:50Z",
   "source_url": "https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2099"
 }
